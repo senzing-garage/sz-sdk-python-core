@@ -7,6 +7,12 @@ This project adheres to [Semantic Versioning].
 
 ## [Unreleased]
 
+### Changed in Unreleased
+
+- `orjson` is now an optional extra (`pip install senzing_core[orjson]`) instead of a required dependency,
+  because every current `orjson` release is affected by PYSEC-2026-4403, -4404, -4405 and -4406.
+  Without it, the standard-library `json` module is used.
+
 ## [1.0.3] - 2025-10-02
 
 ### Changed in 1.0.3

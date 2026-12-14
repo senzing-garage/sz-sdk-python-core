@@ -9,13 +9,16 @@ classifiers = [
   "Programming Language :: Python :: 3",
   "Operating System :: OS Independent",
 ]
-dependencies = ["orjson==3.13.0", "senzing >= 4.0.0"]
+dependencies = ["senzing >= 4.0.0"]
 license = "Apache-2.0"
 license-files = [
   "LICENSE",
   ".github/senzing-corporate-contributor-license-agreement.pdf",
   ".github/senzing-individual-contributor-license-agreement.pdf",
 ]
+
+[project.optional-dependencies]
+orjson = ["orjson==3.13.0"]
 
 [project.urls]
 bugtracker = "https://github.com/senzing-garage/sz-sdk-python-core/issues"
